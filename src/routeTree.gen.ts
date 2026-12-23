@@ -10,33 +10,193 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as BuildingDesignReviewRouteImport } from './routes/building-design-review'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DrainageSewerageReviewRouteImport } from './routes/drainage-sewerage-review'
+import { Route as FireSafetyDesignReviewRouteImport } from './routes/fire-safety-design-review'
+import { Route as MepCoordinationReviewRouteImport } from './routes/mep-coordination-review'
+import { Route as OurProcessRouteImport } from './routes/our-process'
+import { Route as PipelineDesignReviewRouteImport } from './routes/pipeline-design-review'
+import { Route as PlumbingDesignReviewRouteImport } from './routes/plumbing-design-review'
+import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
+import { Route as SiteInspectionRouteImport } from './routes/site-inspection'
+import { Route as TermsRouteImport } from './routes/terms'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BuildingDesignReviewRoute = BuildingDesignReviewRouteImport.update({
+  id: '/building-design-review',
+  path: '/building-design-review',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DrainageSewerageReviewRoute = DrainageSewerageReviewRouteImport.update({
+  id: '/drainage-sewerage-review',
+  path: '/drainage-sewerage-review',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FireSafetyDesignReviewRoute = FireSafetyDesignReviewRouteImport.update({
+  id: '/fire-safety-design-review',
+  path: '/fire-safety-design-review',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MepCoordinationReviewRoute = MepCoordinationReviewRouteImport.update({
+  id: '/mep-coordination-review',
+  path: '/mep-coordination-review',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OurProcessRoute = OurProcessRouteImport.update({
+  id: '/our-process',
+  path: '/our-process',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PipelineDesignReviewRoute = PipelineDesignReviewRouteImport.update({
+  id: '/pipeline-design-review',
+  path: '/pipeline-design-review',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlumbingDesignReviewRoute = PlumbingDesignReviewRouteImport.update({
+  id: '/plumbing-design-review',
+  path: '/plumbing-design-review',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
+  id: '/privacy-policy',
+  path: '/privacy-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SiteInspectionRoute = SiteInspectionRouteImport.update({
+  id: '/site-inspection',
+  path: '/site-inspection',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/building-design-review': typeof BuildingDesignReviewRoute
+  '/contact': typeof ContactRoute
+  '/drainage-sewerage-review': typeof DrainageSewerageReviewRoute
+  '/fire-safety-design-review': typeof FireSafetyDesignReviewRoute
+  '/mep-coordination-review': typeof MepCoordinationReviewRoute
+  '/our-process': typeof OurProcessRoute
+  '/pipeline-design-review': typeof PipelineDesignReviewRoute
+  '/plumbing-design-review': typeof PlumbingDesignReviewRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
+  '/site-inspection': typeof SiteInspectionRoute
+  '/terms': typeof TermsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/building-design-review': typeof BuildingDesignReviewRoute
+  '/contact': typeof ContactRoute
+  '/drainage-sewerage-review': typeof DrainageSewerageReviewRoute
+  '/fire-safety-design-review': typeof FireSafetyDesignReviewRoute
+  '/mep-coordination-review': typeof MepCoordinationReviewRoute
+  '/our-process': typeof OurProcessRoute
+  '/pipeline-design-review': typeof PipelineDesignReviewRoute
+  '/plumbing-design-review': typeof PlumbingDesignReviewRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
+  '/site-inspection': typeof SiteInspectionRoute
+  '/terms': typeof TermsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/building-design-review': typeof BuildingDesignReviewRoute
+  '/contact': typeof ContactRoute
+  '/drainage-sewerage-review': typeof DrainageSewerageReviewRoute
+  '/fire-safety-design-review': typeof FireSafetyDesignReviewRoute
+  '/mep-coordination-review': typeof MepCoordinationReviewRoute
+  '/our-process': typeof OurProcessRoute
+  '/pipeline-design-review': typeof PipelineDesignReviewRoute
+  '/plumbing-design-review': typeof PlumbingDesignReviewRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
+  '/site-inspection': typeof SiteInspectionRoute
+  '/terms': typeof TermsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/building-design-review'
+    | '/contact'
+    | '/drainage-sewerage-review'
+    | '/fire-safety-design-review'
+    | '/mep-coordination-review'
+    | '/our-process'
+    | '/pipeline-design-review'
+    | '/plumbing-design-review'
+    | '/privacy-policy'
+    | '/site-inspection'
+    | '/terms'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/building-design-review'
+    | '/contact'
+    | '/drainage-sewerage-review'
+    | '/fire-safety-design-review'
+    | '/mep-coordination-review'
+    | '/our-process'
+    | '/pipeline-design-review'
+    | '/plumbing-design-review'
+    | '/privacy-policy'
+    | '/site-inspection'
+    | '/terms'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/building-design-review'
+    | '/contact'
+    | '/drainage-sewerage-review'
+    | '/fire-safety-design-review'
+    | '/mep-coordination-review'
+    | '/our-process'
+    | '/pipeline-design-review'
+    | '/plumbing-design-review'
+    | '/privacy-policy'
+    | '/site-inspection'
+    | '/terms'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  BuildingDesignReviewRoute: typeof BuildingDesignReviewRoute
+  ContactRoute: typeof ContactRoute
+  DrainageSewerageReviewRoute: typeof DrainageSewerageReviewRoute
+  FireSafetyDesignReviewRoute: typeof FireSafetyDesignReviewRoute
+  MepCoordinationReviewRoute: typeof MepCoordinationReviewRoute
+  OurProcessRoute: typeof OurProcessRoute
+  PipelineDesignReviewRoute: typeof PipelineDesignReviewRoute
+  PlumbingDesignReviewRoute: typeof PlumbingDesignReviewRoute
+  PrivacyPolicyRoute: typeof PrivacyPolicyRoute
+  SiteInspectionRoute: typeof SiteInspectionRoute
+  TermsRoute: typeof TermsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +208,107 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/building-design-review': {
+      id: '/building-design-review'
+      path: '/building-design-review'
+      fullPath: '/building-design-review'
+      preLoaderRoute: typeof BuildingDesignReviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/drainage-sewerage-review': {
+      id: '/drainage-sewerage-review'
+      path: '/drainage-sewerage-review'
+      fullPath: '/drainage-sewerage-review'
+      preLoaderRoute: typeof DrainageSewerageReviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fire-safety-design-review': {
+      id: '/fire-safety-design-review'
+      path: '/fire-safety-design-review'
+      fullPath: '/fire-safety-design-review'
+      preLoaderRoute: typeof FireSafetyDesignReviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mep-coordination-review': {
+      id: '/mep-coordination-review'
+      path: '/mep-coordination-review'
+      fullPath: '/mep-coordination-review'
+      preLoaderRoute: typeof MepCoordinationReviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/our-process': {
+      id: '/our-process'
+      path: '/our-process'
+      fullPath: '/our-process'
+      preLoaderRoute: typeof OurProcessRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pipeline-design-review': {
+      id: '/pipeline-design-review'
+      path: '/pipeline-design-review'
+      fullPath: '/pipeline-design-review'
+      preLoaderRoute: typeof PipelineDesignReviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/plumbing-design-review': {
+      id: '/plumbing-design-review'
+      path: '/plumbing-design-review'
+      fullPath: '/plumbing-design-review'
+      preLoaderRoute: typeof PlumbingDesignReviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy-policy': {
+      id: '/privacy-policy'
+      path: '/privacy-policy'
+      fullPath: '/privacy-policy'
+      preLoaderRoute: typeof PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/site-inspection': {
+      id: '/site-inspection'
+      path: '/site-inspection'
+      fullPath: '/site-inspection'
+      preLoaderRoute: typeof SiteInspectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  BuildingDesignReviewRoute: BuildingDesignReviewRoute,
+  ContactRoute: ContactRoute,
+  DrainageSewerageReviewRoute: DrainageSewerageReviewRoute,
+  FireSafetyDesignReviewRoute: FireSafetyDesignReviewRoute,
+  MepCoordinationReviewRoute: MepCoordinationReviewRoute,
+  OurProcessRoute: OurProcessRoute,
+  PipelineDesignReviewRoute: PipelineDesignReviewRoute,
+  PlumbingDesignReviewRoute: PlumbingDesignReviewRoute,
+  PrivacyPolicyRoute: PrivacyPolicyRoute,
+  SiteInspectionRoute: SiteInspectionRoute,
+  TermsRoute: TermsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

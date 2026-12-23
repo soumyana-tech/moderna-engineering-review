@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project structure
+
+- Company and contact details live only in `src/lib/site.ts`; pages read them from there. Why: one place to swap placeholders for real details.
+- Page copy and lists live in `src/lib/services.ts` and `src/lib/site-content.ts`; shared sections live in `src/components/site/`. Why: every service page is the same template fed by data.
+- Each public page is its own top-level route with its own `head()` built by `pageMeta` in `src/lib/seo.ts`. Why: SEO-friendly URLs and unique metadata.
+- Enquiries are saved by server functions in `src/lib/enquiry.functions.ts` (helpers in `enquiry.server.ts`, shared rules in `enquiry-schema.ts`); drawings go to a private storage bucket through server-issued signed upload links. Why: visitors never get read access to submissions or files.
